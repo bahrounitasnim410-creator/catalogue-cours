@@ -2,3 +2,42 @@
   border: 2px solid #dd0031;
   background-color: #fdecef;
 }
+.controles {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.controles input,
+.controles select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-weight: bold;
+}
+
+.badge--frontend {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge--backend {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge--langage {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge--autre {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
