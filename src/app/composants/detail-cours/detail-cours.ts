@@ -1,9 +1,12 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import { Cours } from '../liste-cours/liste-cours';
 
 @Component({
-  imports: [],
   selector: 'app-detail-cours',
-  styleUrl: './detail-cours.css',
+  imports: [],
   templateUrl: './detail-cours.html',
+  styleUrl: './detail-cours.css',
 })
-export class DetailCours {}
+export class DetailCours {
+  @Input() cours: Cours | null = null;
+}
