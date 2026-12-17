@@ -1,4 +1,3 @@
-
 <div class="controles">
 
   <input
@@ -16,13 +15,9 @@
 
 <section class="liste-cours">
 
-  @for (c of cours | filtreCours:recherche | triCours:tri; track c.titre) {
+  @for (c of cours | filtreCours:recherche | triCours:tri; track c.id) {
 
-    <article
-      class="carte-cours"
-      [class.actif]="c === coursActif"
-      (click)="selectionner(c)"
-    >
+    <article class="carte-cours">
 
       <h2>{{ c.titre }}</h2>
 
@@ -57,6 +52,8 @@
       <p>Durée : {{ c.duree }}</p>
 
       <p>Places disponibles : {{ c.places }}</p>
+
+      <a [routerLink]="['/cours', c.id]">Voir le détail</a>
 
     </article>
 
